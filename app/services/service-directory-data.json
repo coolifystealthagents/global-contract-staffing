@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/communication-best-practices-remote-teams",
+        "title": "Communication Best Practices for Remote Teams",
+        "image": "/service-photos/communication-best-practices-remote-teams.webp"
+      },
+      {
+        "path": "/services/customer-support-contract-team",
+        "title": "Customer support contract team",
+        "image": "/refresh-20261113/service2.webp"
+      },
+      {
+        "path": "/services/customer-retention-contract-staff",
+        "title": "Remote Contract Staffing for Customer Retention",
+        "image": "/service-photos/customer-retention-contract-staff.webp"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/compliance-contract-staff",
+        "title": "Remote Contract Staffing for Compliance Tasks",
+        "image": "/service-photos/compliance-contract-staff.webp"
+      },
+      {
+        "path": "/services/remote-data-entry-contract-staff",
+        "title": "Remote Data Entry Contract Services",
+        "image": "/service-photos/remote-data-entry-contract-staff.webp"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/contract-staffing-role-definitions",
+        "title": "Contract Staffing Role Definitions",
+        "image": "/service-photos/contract-staffing-role-definitions.webp"
+      },
+      {
+        "path": "/services/effective-remote-team-workflows",
+        "title": "Effective Remote Team Workflows",
+        "image": "/service-photos/effective-remote-team-workflows.webp"
+      },
+      {
+        "path": "/services/managing-remote-contract-teams",
+        "title": "Managing Remote Contract Teams",
+        "image": "/service-photos/managing-remote-contract-teams.webp"
+      },
+      {
+        "path": "/services/measuring-remote-staff-performance",
+        "title": "Measuring Remote Staff Performance",
+        "image": "/service-photos/measuring-remote-staff-performance.webp"
+      },
+      {
+        "path": "/services/operations-contract-team",
+        "title": "Operations contract team",
+        "image": "/refresh-20261113/service1.webp"
+      },
+      {
+        "path": "/services/project-coordination-team",
+        "title": "Project coordination contract team",
+        "image": "/refresh-20261113/service6.webp"
+      },
+      {
+        "path": "/services/recruitment-coordination-team",
+        "title": "Recruitment coordination team",
+        "image": "/refresh-20261113/service7.webp"
+      },
+      {
+        "path": "/services/research-contract-team",
+        "title": "Research contract team",
+        "image": "/refresh-20261113/service5.webp"
+      },
+      {
+        "path": "/services/sales-support-contract-team",
+        "title": "Sales support contract team",
+        "image": "/refresh-20261113/service3.webp"
+      },
+      {
+        "path": "/services/vendor-administration-team",
+        "title": "Vendor administration team",
+        "image": "/refresh-20261113/service8.webp"
+      }
+    ]
+  },
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/finance-admin-contract-team",
+        "title": "Finance administration contract team",
+        "image": "/refresh-20261113/service4.webp"
+      }
+    ]
+  }
+]
