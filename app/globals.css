@@ -38,3 +38,6 @@
 /* Compact editorial listing cards for the current batch */
 .article-card h2,.content-card h2{font-size:1.5rem;line-height:1.22;letter-spacing:-.015em;margin:.6rem 0 .5rem}
 .article-card .article-thumb{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin-bottom:.9rem}
+
+/* Leave the description available to screen readers. */
+html:root body main figure.lx-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)){position:absolute!important;inset:auto!important;width:1px!important;height:1px!important;min-height:0!important;min-width:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important;box-shadow:none!important;pointer-events:none!important}
