@@ -23,5 +23,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     data-website-id="dc_9my63cegw0if0y"
     data-domain="globalcontractstaffing.com"
     strategy="afterInteractive"
-  /></body></html>;
+  /><Reader17 /></body></html>;
 }
+
+import Reader17 from "./Reader17";
