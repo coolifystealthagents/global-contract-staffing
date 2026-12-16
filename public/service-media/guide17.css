@@ -205,8 +205,8 @@ body:has([data-reader17=legacy]) :is(.ip-service,.nx-page,.service-detail,main) 
 body:has([data-reader17=legacy]) :is(article p+p,section p+p){margin-block-start:1em}
 body:has([data-reader17=legacy]) :is(.ip-quality-content,.rx-review article,.sd-section article) li+li{margin-block-start:14px}
 body:has([data-reader17=legacy]) :is(.ip-quality,.ip-fit){display:block}
-body:has([data-reader17=legacy]) .ip-quality .ip-sticky-title{position:static;display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center;max-width:none;margin-bottom:36px}
-body:has([data-reader17=legacy]) .ip-quality .ip-sticky-title p{flex-basis:100%}
+body:has([data-reader17=legacy]) .ip-quality .ip-review-intro17{position:static;display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center;max-width:none;margin-bottom:36px}
+body:has([data-reader17=legacy]) .ip-quality .ip-review-intro17 p{flex-basis:100%}
 body:has([data-reader17=legacy]) .ip-quality-content{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px}
 body:has([data-reader17=legacy]) .ip-quality-content>article{padding-top:24px;border-top:1px solid currentColor}
 body:has([data-reader17=legacy]) .ip-fit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px}
@@ -219,3 +219,10 @@ body:has([data-reader17=legacy]) .ip-fit{display:grid;grid-template-columns:repe
 .pep-reader17 h3{margin-top:1.75em}
 .pep-reader17 li+li{margin-top:.85rem}
 .pep-reader17 table{display:block;overflow-x:auto}
+
+.ip-quality .ip-review-intro17{position:static!important;inset:auto!important;transform:none!important;translate:none!important;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px!important;margin-bottom:42px!important;height:auto!important}
+.ip-review-intro17 .ip-kicker{grid-column:1/-1;margin:0}
+.ip-review-intro17 h2{grid-row:2/4;margin:0;line-height:1.1}
+.ip-review-intro17 p:not(.ip-kicker){margin:0;max-width:55ch}
+.ip-review-intro17 a{justify-self:start}
+@media(max-width:800px){.ip-quality .ip-review-intro17{grid-template-columns:100%}.ip-review-intro17 h2{grid-row:auto}}
