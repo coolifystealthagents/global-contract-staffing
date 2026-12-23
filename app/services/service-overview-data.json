@@ -1,0 +1,72 @@
+{
+  "heading": "Contract staffing that connects the work.",
+  "intro": "Build dependable remote support across customer communication, records, staffing and administration. Define the responsibilities, systems and internal decision owners before starting.",
+  "directory": "Explore contract staffing services",
+  "dirIntro": "Choose the recurring function that needs reliable coverage.",
+  "scopeTitle": "Separate responsibilities. Shared direction.",
+  "scopeIntro": "A contract role works best when the handoff and operating rules are clear. Connect adjacent functions through shared working standards and internal owners.",
+  "scope": [
+    [
+      "Client and operational coverage",
+      "Support approved customer workflows, contact records, team communication and recurring follow-up."
+    ],
+    [
+      "Records, staffing and billing administration",
+      "Maintain documented records and coordination queues, with inputs and outputs that can be checked by your team."
+    ],
+    [
+      "Clear approval ownership",
+      "Your business retains hiring decisions, financial authorization, compliance interpretation and contractual commitments."
+    ]
+  ],
+  "workflow": [
+    [
+      "Define the function",
+      "Agree on recurring tasks, systems, coverage hours and required deliverables."
+    ],
+    [
+      "Match the appropriate professional",
+      "Discuss experience, operating rhythm and the responsibilities of the role."
+    ],
+    [
+      "Establish the handoffs",
+      "Set up approved tools, access, communication routes and escalation instructions."
+    ],
+    [
+      "Review delivery",
+      "Check the quality of records, response cadence and exception handling, then adjust scope."
+    ]
+  ],
+  "faq": [
+    [
+      "Can we begin with one function?",
+      "Yes. Begin with a repeatable queue and defined handoff, then consider more connected work once the scope is operating."
+    ],
+    [
+      "How does the contractor work with our systems?",
+      "Agree on the tools, approved permissions, hours and communication channels before onboarding."
+    ],
+    [
+      "Who owns decisions and approvals?",
+      "Your named internal owner retains hiring, contractual, compliance and financial decisions."
+    ],
+    [
+      "What should we bring to the first conversation?",
+      "Bring a description of the work, volume, systems and coverage expectations, plus a redacted example if available."
+    ]
+  ],
+  "close": [
+    "Build the role around the reality.",
+    "Tell us which operating function needs clearer ownership and reliable coverage."
+  ],
+  "ctaLabel": "Book a Free Consultation",
+  "hero": {
+    "src": "/service-overview/hero.webp",
+    "alt": "Team discussing a presentation in a bright office.",
+    "width": 1320,
+    "height": 880
+  },
+  "faqIntro": "Plan coverage, internal ownership and practical handoffs for the contract role.",
+  "heroId": "",
+  "ctaId": ""
+}

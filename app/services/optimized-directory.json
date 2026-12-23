@@ -1,0 +1,118 @@
+[
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/communication-best-practices-remote-teams",
+        "title": "Communication Best Practices for Remote Teams",
+        "description": "Guidelines for effective communication in remote contract teams, recommended communication tools and platforms.",
+        "image": "/service-overview/d602fb214937.webp"
+      },
+      {
+        "path": "/services/customer-support-contract-team",
+        "title": "Customer support contract team",
+        "description": "Handle approved service workflows with documented escalation.",
+        "image": "/service-overview/9deb00bf23e8.webp"
+      },
+      {
+        "path": "/services/customer-retention-contract-staff",
+        "title": "Remote Contract Staffing for Customer Retention",
+        "description": "Remote customer retention specialists, loyalty program management and execution.",
+        "image": "/service-overview/df16f2efcd54.webp"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/compliance-contract-staff",
+        "title": "Remote Contract Staffing for Compliance Tasks",
+        "description": "Remote contract staff trained in compliance regulations and standards, ongoing monitoring and reporting of compliance tasks.",
+        "image": "/service-overview/4be785a59877.webp"
+      },
+      {
+        "path": "/services/remote-data-entry-contract-staff",
+        "title": "Remote Data Entry Contract Services",
+        "description": "Provision of remote data entry professionals on contract, accurate and timely data entry and processing services.",
+        "image": "/service-overview/71f03afd7787.webp"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/contract-staffing-role-definitions",
+        "title": "Contract Staffing Role Definitions",
+        "description": "Detailed role descriptions tailored for remote contract positions, guidelines for aligning contract roles with business objectives.",
+        "image": "/service-overview/760e1be20c26.webp"
+      },
+      {
+        "path": "/services/effective-remote-team-workflows",
+        "title": "Effective Remote Team Workflows",
+        "description": "Customized workflow designs tailored for remote contract teams, integration of collaboration and project management tools.",
+        "image": "/service-overview/7513046317ed.webp"
+      },
+      {
+        "path": "/services/managing-remote-contract-teams",
+        "title": "Managing Remote Contract Teams",
+        "description": "Strategies and best practices for managing remote contract teams, tools and processes to monitor team performance and productivity.",
+        "image": "/service-overview/2809604848e7.webp"
+      },
+      {
+        "path": "/services/measuring-remote-staff-performance",
+        "title": "Measuring Remote Staff Performance",
+        "description": "Performance tracking frameworks suitable for remote contract staff, metrics and KPIs tailored to contract roles.",
+        "image": "/service-overview/c543cfc853ee.webp"
+      },
+      {
+        "path": "/services/operations-contract-team",
+        "title": "Operations contract team",
+        "description": "Support repeatable operational queues with clear ownership.",
+        "image": "/service-overview/6f8a4fdab8b6.webp"
+      },
+      {
+        "path": "/services/project-coordination-team",
+        "title": "Project coordination contract team",
+        "description": "Maintain work plans, action logs, and cross-team handoffs.",
+        "image": "/service-overview/135f09a8fa71.webp"
+      },
+      {
+        "path": "/services/recruitment-coordination-team",
+        "title": "Recruitment coordination team",
+        "description": "Keep interview schedules, candidate communications, and hiring records organized for your hiring team.",
+        "image": "/service-overview/6ce8d5a467ab.webp"
+      },
+      {
+        "path": "/services/research-contract-team",
+        "title": "Research contract team",
+        "description": "Prepare source-led research and organized findings.",
+        "image": "/service-overview/3ebd50e358ea.webp"
+      },
+      {
+        "path": "/services/sales-support-contract-team",
+        "title": "Sales support contract team",
+        "description": "Prepare research, CRM, scheduling, and follow through operations.",
+        "image": "/service-overview/8daff62fd806.webp"
+      },
+      {
+        "path": "/services/vendor-administration-team",
+        "title": "Vendor administration team",
+        "description": "Organize supplier records, document requests, and routine follow-up around your procurement process.",
+        "image": "/service-overview/292fd9983fa9.webp"
+      }
+    ]
+  },
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/finance-admin-contract-team",
+        "title": "Finance administration contract team",
+        "description": "Prepare routine finance records for accountable review.",
+        "image": "/service-overview/4901302669b1.webp"
+      }
+    ]
+  }
+]
