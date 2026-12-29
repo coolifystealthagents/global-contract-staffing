@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArticleHero } from '@/components/ArticleHero';
 import { ArticleSidebar } from '@/components/ArticleSidebar';
+import { MobileToc } from '@/components/MobileToc';
 import { researchBySlug, researchPosts } from '@/lib/content';
 import { site } from '@/lib/site';
 import '../../article.css';
@@ -96,6 +97,7 @@ export default async function ResearchPostPage({ params }: { params: Promise<{ s
       </header>
 
       <div className="article-shell article-layout">
+        <div className="article-mobile-nav"><MobileToc items={tocItems} /></div>
         <ArticleSidebar
           items={tocItems}
           related={related.map((item) => ({ href: `/research/${item.slug}`, label: item.title, meta: item.cluster }))}
