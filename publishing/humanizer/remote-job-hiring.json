@@ -1,0 +1,38 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/remote-job-hiring.before.md",
+  "before_sha256": "ec1771ea73f3fd0238b4f34a1ff6eb4a563861d84b0b6e818f3d8d435feac1f6",
+  "audit_path": "publishing/humanizer/remote-job-hiring.audit.md",
+  "final_sha256": "f71ffd07bc1f9918437c132eba0fea2d8a67dde142b98697dd260407c49f39ec",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Overview of remote job market trends",
+    "Key benefits of remote hiring for businesses",
+    "Popular remote job roles in North Carolina",
+    "Customer support",
+    "Tech and data",
+    "Health care and finance",
+    "Challenges and solutions in remote recruitment",
+    "Best practices for managing remote employees",
+    "Write a clear job post",
+    "Hold short check-ins",
+    "Help new hires settle in",
+    "Measure results, not hours",
+    "FAQ: Common questions about remote job hiring processes",
+    "What is remote job hiring?",
+    "How do I find remote jobs?",
+    "Do remote jobs pay less?",
+    "What do employers need to hire remote staff?",
+    "Can a small firm hire remote workers in North Carolina?",
+    "Is remote job hiring only for tech jobs?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
