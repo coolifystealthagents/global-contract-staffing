@@ -161,6 +161,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               alt={`Editorial cover for ${post.title}`}
               fill
               priority
+              unoptimized
               sizes="(max-width: 960px) 90vw, 40vw"
             />
           </figure>
